@@ -1,3 +1,3 @@
 # AbolishMalapportionment.us
-End minority rule in The United States forever. 🇺🇸
+End minority rule in the United States forever. 🇺🇸
 
